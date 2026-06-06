@@ -1,0 +1,14 @@
+{
+  "name": "changes-hair-center",
+  "version": "1.0.0",
+  "description": "CHANGES Hair Center — SaaS All-in-One (un solo archivo)",
+  "main": "changes-hair-center-todo-en-uno.js",
+  "scripts": {
+    "start": "node changes-hair-center-todo-en-uno.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.0"
+  }
+}
